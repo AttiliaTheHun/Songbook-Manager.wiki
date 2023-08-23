@@ -1,1 +1,2 @@
 # Frequently Asked Questions
+- [What is an Easter mode and how do I activate one](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Easter)
