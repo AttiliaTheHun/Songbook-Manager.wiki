@@ -5,4 +5,7 @@
 - [User Guide](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/User-Guide)
   - [Czech](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Czech)
   - [English](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/English)
+- [FAQs](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/FAQ)
+- [Troubleshooting](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Troubleshooting)
+- [Contributing](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Contributing)
 
