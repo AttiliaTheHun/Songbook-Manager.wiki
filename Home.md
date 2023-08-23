@@ -1,1 +1,3 @@
 # Songbook Manager Wiki
+
+## Features
