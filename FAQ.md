@@ -2,3 +2,4 @@
 - [What is an Easter mode and how do I activate one](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Easter)
 - [How to build](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/How-To-Build)
 - [Creating custom collection](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Creating-Custom-Collection)
+- [Keyboard Shortcuts](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts)
