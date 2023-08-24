@@ -4,5 +4,6 @@
 ### Client
 ### HTMLGenerator
 ### PDFGenerator
+### ZipGenerator
 ## Interfaces
 ### KeyEventListener
