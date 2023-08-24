@@ -7,7 +7,7 @@
 - Preview PDF action and buttons
 - View in Browser button
 - Interwine Song name in the collection and the song file if enabled in settings
-
+- Make dynamic songlist generation work for any number of songs
 
 ## Bugs Under Supervision
 ## Improvements
