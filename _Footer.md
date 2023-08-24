@@ -4,5 +4,6 @@
 • [FAQ](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/FAQ)
 • [Troubleshooting](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Troubleshooting)
 • [Contributing](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Contributing) 
-• <img src="http://underhand.clanweb.eu/res/discord.png" alt="drawing" width="16px" height="16px"/>
-Contact Me -> AttilaTheHun#9489
+• Contact Me -> 
+<img src="http://underhand.clanweb.eu/res/discord.png" alt="drawing" width="16px" height="16px"/>
+AttilaTheHun#9489
