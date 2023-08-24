@@ -1,6 +1,7 @@
 `package attilathehun.songbook`
 # Package Overview
 ## Classes
+### Main
 ### SongbookApplication
 ### SongbookController
 ## Subpackages
