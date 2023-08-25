@@ -1,5 +1,5 @@
 # Basic Setup
-For basic setup we will completely ignore the server part and focus simply on a fresh new local installation and creation of our very first songbook. IF you are insterested in setting up both the desktop client and his web server companion, check [Advanced Setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Advanced-Setup).
+For basic setup we will completely ignore the server part and focus simply on a fresh new local installation and creation of our very first songbook. If you are insterested in setting up both the desktop client and his web server companion, check [Advanced Setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Advanced-Setup).
 ## Getting the executable
 For our basic setup we do not have to maky any changes to the source code and thus we can use a precompiled executable from [releases](https://github.com/AttiliaTheHun/Songbook-Manager/releases/). If you do not trust me, you can of course build the application yourself- see [How To Build](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/How-To-Build).
 ## Installing
