@@ -18,7 +18,16 @@ The settings are stored in JSON format and contain many important values. Bellow
 |`REMOTE_SAVE_LOAD_ENABLED`| whether to save and load data remotely to the server. Do not enable if you do not remember setting up any server.|
 |`TEMP_FILE_PATH`| points to the folder for temporary session files.|
 |`ASSETS_RESOURCES_FILE_PATH`| points to the folder with asset resources.|
-|`OUTPUT_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`OUTPUT_FILE_PATH`| points to the location for export output.|
+|`DATA_FILE_PATH`| points to the data folder where the entire songbook is stored.|
+|`TEMP_TIMESTAMP_FILE_PATH`| points to the `session_timestamp.txt` file.|
+|`REMOTE_DATA_ZIP_FILE_DOWNLOAD_URL`| address of the server API endpoint for download.|
+|`REMOTE_DATA_FILE_HASH_URL`| address of the server API endpoint for remote data checksum.|
+|`REMOTE_DATA_FILW_LAST_EDITED_URL`| address of the server API endpoint for remote data last modification data.|
+|`DEFAULT_READ_TOKEN`| default token for server authentification. Never use a token with writing permissions!|
+|`AUTH_FILE_PATH`| points to the `.auth` file with authentification tokens.|
+|`LOG_FILE_PATH`| points to the `log.txt` file.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
