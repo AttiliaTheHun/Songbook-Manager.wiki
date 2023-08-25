@@ -123,7 +123,7 @@ If a song is too long no matter how much you strip the spaces between verses, yo
 | `song-text-long-plus-one` | 14px | `chords-long-plus-one` |
 | `song-text-slaboch` | 11.5px | `chords-slaboch` |
 
-As you may have notice, changing the font size has an effect to the layout. We need to cope for this by using a special class for chords. For example instead of:
+As you may have notice, changing the font size has an effect on the layout. We need to cope for this by using a special class for chords. For example instead of:
 ```html
 <span class="chords">       G                 C            G</span>
 ```
