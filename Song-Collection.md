@@ -3,13 +3,13 @@ The songbook is defined as a collection of songs. Each song is stored in a separ
 ## Song Record
 A song record consists of the following fields:
 ### name
-Name is a string of text. It is not required but blank names can create a lot of confusion.
+`name` is a string of text. It is not required but blank names can create a lot of confusion.
 ### id
-Id is an integer. It is required but in the Standard Collection the Collection Manager deals with song ids internally and the user can affect them only by manually changing the record in `collection.json` and renaming the corresponding `.html` file. This action is not recommended for it can easily break the songbook.
+`id` is an integer. It is required but in the Standard Collection the Collection Manager deals with song ids internally and the user can affect them only by manually changing the record in `collection.json` and renaming the corresponding `.html` file. This action is not recommended for it can easily break the songbook.
 ### url
-URL is a string of text representing a web address. It is intended for a youtube video of performance of the given song. This URL can then be opened from the Main Window by utilising the keyboard shortcut `CTLR + O`. This property is not required and defaults to an empty string.
+`url` is a string of text representing a web address. It is intended for a youtube video of performance of the given song. This `url can then be opened from the Main Window by utilising the keyboard shortcut `CTLR + O`. This property is not required and defaults to an empty string.
 ### active
-Active is a boolean (`true`/`false`). When a song is marked as not active (active is on `false`), it will not be displayed in the WebView or included into the export file. It is a required property which defaults to `true`;
+`active` is a boolean (`true`/`false`). When a song is marked as not active (`active` is on `false`), it will not be displayed in the WebView or included into the export file. It is a required property which defaults to `true`;
 
 It is recommended to *deactivate* songs instead of deleting them, because you may later *reactivate* them by clicking a single button, compared to the effort of creating the song all over again.
 ## Collection Editor
