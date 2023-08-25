@@ -7,7 +7,6 @@
 - Preview PDF action and buttons
 - View in Browser button
 - Interwine Song name in the collection and the song file if enabled in settings
-- Make dynamic songlist generation work for any number of songs
 
 ## Bugs Under Supervision
 - Collection editor does not display song urls
@@ -22,4 +21,5 @@
 - Utilise [Key Binding API](https://docs.oracle.com/javase/tutorial/uiswing/misc/keybinding.html) instead of listeners
 - Redo the code so that introducing another collection is easier or even easy
 - Add more collection helper and util methods to save code from other classes
+- Learn to do and implement unit testing
 ## Other
