@@ -82,6 +82,7 @@ For example this verse will have smaller space between itself and the one before
 </span>
 ```
 
+#### Available margin classes
 | class | margin-top |
 | ----- | ---------- |
 | `ultra-small-br` | -100px |
@@ -95,4 +96,18 @@ For example this verse will have smaller space between itself and the one before
 | `big-br` | 30px |
 | `very-big-br` | 50px |
 | `ultra-big-br` | 70px |
-
+#### When non of the margin classes feel right
+When you can not utilise any of the standard margin classes, you may need a little workaround. You can set the `margin-top` property manually. See this code example:
+```html
+<br>
+<span class="line small-br">
+<span class="lyrics">2. A v jeho blízkosti se náhle zdá,</span>
+</span>
+````
+The song was too long to fit a single A5 page even when using `small-br`. Logically we tried to use `very-small-br` but that was too small a space between verses. Thus we had to compromise and set the margins manually as follows:
+```html
+<br>
+<span class="line" style="margin-top: -77px;">
+<span class="lyrics">2. A v jeho blízkosti se náhle zdá,</span>
+</span>
+```
