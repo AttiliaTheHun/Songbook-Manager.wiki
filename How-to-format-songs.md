@@ -96,7 +96,7 @@ For example this verse will have smaller space between itself and the one before
 | `big-br` | 30px |
 | `very-big-br` | 50px |
 | `ultra-big-br` | 70px |
-#### When non of the margin classes feel right
+#### When none of the margin classes feel right
 When you can not utilise any of the standard margin classes, you may need a little workaround. You can set the `margin-top` property manually. See this code example:
 ```html
 <br>
@@ -110,4 +110,24 @@ The song was too long to fit a single A5 page even when using `small-br`. Logica
 <span class="line" style="margin-top: -77px;">
 <span class="lyrics">2. A v jeho blízkosti se náhle zdá,</span>
 </span>
+```
+
+This is the basic formatting you should be good with. Alternatively you can read on.
+## Advanced formatting for long songs
+If a song is too long no matter how much you strip the spaces between verses, you need to use another tool. Alongside with the spaces between verse, we can help by subtracting the font size used for the song. This we do by changing the class of the `song-text` `<pre>` element analogiaclly to the previous example.
+#### Available font size classes
+| class | font-size | chord class |
+| ----- | ---------- | ---------- |
+| `song-text` default |  | `chords` |
+| `song-text-long` | 15px | `chords-long` |
+| `song-text-long-plus-one` | 14px | `chords-long-plus-one` |
+| `song-text-slaboch` | 11.5px | `chords-slaboch` |
+
+As you may have notice, changing the font size has an effect to the layout. We need to cope for this by using a special class for chords. For example instead of:
+```html
+<span class="chords">       G                 C            G</span>
+```
+We write this (assuming we used `song-text-long` on our `<pre>` element):
+```html
+<span class="chords-long">       G                 C            G</span>
 ```
