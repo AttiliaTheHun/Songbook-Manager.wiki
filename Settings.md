@@ -2,9 +2,21 @@
 Upon the first run the program creates a file called `settings.json`. Since then as long as the file exists and is of correct format it is used as a source of settings. (The program won't tell you the settings are corrupt, he will go back to the default values but trust me, there will be cues.)
 
 The settings are stored in JSON format and contain many important values. Bellow is a complete list and explanation of every accepted setting. Nevertheless we recommend not to alter the settings unless you are sure what you are doing. (For example you have been directed here from the [Advanced Setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Advanced-Setup) section)
-
-## Attributes               Meaning
-`COLLECTION_FILE_PATH`: points to the `collection.json` file which contains the Standard Collection.
+## Attributes
+| Attribute | Meaning |
+| --------- | ------- |
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`EASTER_COLLECTION_FILE_PATH`| |
+|`SONG_DATA_FILE_PATH`| points to the folder where the song HTML files are stored.|
+|`EGG_DATA_FILE_PATH`| |
+|`RESOURCE_FILE_PATH`| points to the resources folder.|
+|`CSS_RESOURCES_FILE_PATH`| points to the css folder.|
+|`TEMPLATE_RESOURCES_FILE_PATH`| points to the templates folder.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 
 ***
 
