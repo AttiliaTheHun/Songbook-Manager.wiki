@@ -15,6 +15,12 @@ The settings are stored in JSON format and contain many important values. Bellow
 |`DATA_ZIP_FILE_PATH`| points to the `data.zip` file which is used to both saving and loading data.|
 |`EDIT_LOG_FILE_PATH`| points to the `last_modified_by.txt` file that keeps tracks track of when changes to the collection have been made. Useless when working locally.|
 |`AUTO_LOAD_DATA`| whether the client should try to load data from the server on start.|
+|`REMOTE_SAVE_LOAD_ENABLED`| whether to save and load data remotely to the server. Do not enable if you do not remember setting up any server.|
+|`TEMP_FILE_PATH`| points to the folder for temporary session files.|
+|`ASSETS_RESOURCES_FILE_PATH`| points to the folder with asset resources.|
+|`OUTPUT_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
