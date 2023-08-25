@@ -131,3 +131,57 @@ We write this (assuming we used `song-text-long` on our `<pre>` element):
 ```html
 <span class="chords-long">       G                 C            G</span>
 ```
+### Nuclear option
+Sometimes the song is too long that it simply won't fit even if you downscale the font size so much that you need a magnifying glass to see the letters. Then the only available space we have left is on the sides. We can split the song lyrics into two columns to use this space, however at this point the song sometimes ceases to fit horizontally and especially in the output PDF you can see the lines being split and continuing where another lines should be. That is the reason why this is the very last resort.
+
+The formatting is rather simple though:
+1. You need to find a line that looks like this:
+```html <div class="song-text-wrapper short-song">
+```
+In the default template it is located right under the `song-author` `<h4>`.
+
+You need to change the line to this:
+```html
+<div class="song-text-wrapper long-song">
+```
+2. After the `song-text` `<pre>` element you create a new `song-text` `<pre>` element. Then you split your verses evenly between these two element. Content of the first `<pre>` element will be displayed on the left and content of the second one on the right.
+
+Example code:
+```html
+<div class="song-text-wrapper long-song">
+<pre class="song-text">
+
+<span class="line" style="margin-top: 5px;">
+<span class="chords">    Ami</span>
+<span class="lyrics">1.  O dvě řeky dál, když si podzim s barvou hrál</span>
+</span>
+<span class="line">
+<span class="chords">          C</span>
+<span class="lyrics">    jeden stopař kdysi postavil srub.</span>
+</span>
+<span class="line">
+<span class="chords">        Am                  E7         Am</span>
+<span class="lyrics">    Oči měl jako len, lovil kůže celej den,</span>
+</span>
+<span class="line">
+<span class="chords">         E7              Am</span>
+<span class="lyrics">    na prsou nosil kančí zub.</span>
+</span>
+</pre>
+<pre class="song-text">
+<span class="line smaller-br">
+<span class="lyrics">2.  Měl tenhleten muž ze všech nejrychlejší nůž</span>
+</span>
+<span class="line">
+<span class="lyrics">    jeho šíp nikdy neminul cíl.</span>
+</span>
+<span class="line">
+<span class="lyrics">     A svou dívku si vybral z kmene Cherokee,</span>
+</span>
+<span class="line">
+<span class="lyrics">    takže všichni mu říkali Cherokee Bill.</span>
+</span>
+</pre>
+</div>
+```
+TODO: Add a screenshot
