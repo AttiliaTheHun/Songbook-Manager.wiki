@@ -27,12 +27,12 @@ The settings are stored in JSON format and contain many important values. Bellow
 |`DEFAULT_READ_TOKEN`| default token for server authentification. Never use a token with writing permissions!|
 |`AUTH_FILE_PATH`| points to the `.auth` file with authentification tokens.|
 |`LOG_FILE_PATH`| points to the `log.txt` file.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`AUTH_TYPE`| "TOKEN" and "PHRASE" are two accepted values.|
+|`LOG_ENABLED`| whether to log what happens on the inside.|
+|`SCRIPTS_FILE_PATH`| points to the scripts folder.|
+|`DISABLE_FRONTPAGE`| whether to disable the Frontpage plugin. `true` or `false`.|
+|`DISABLE_DYNAMIC_SONGLIST`| whether to disable the DynamicSonglist plugin. `true` or `false`.|
+|`BIND_SONG_TITLES`| whether to update the title of the HTML file and the one stored in the database when the other changes. `true` or `false`.|
 
 ***
 
