@@ -12,8 +12,9 @@ The settings are stored in JSON format and contain many important values. Bellow
 |`RESOURCE_FILE_PATH`| points to the resources folder.|
 |`CSS_RESOURCES_FILE_PATH`| points to the css folder.|
 |`TEMPLATE_RESOURCES_FILE_PATH`| points to the templates folder.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
-|`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
+|`DATA_ZIP_FILE_PATH`| points to the `data.zip` file which is used to both saving and loading data.|
+|`EDIT_LOG_FILE_PATH`| points to the `last_modified_by.txt` file that keeps tracks track of when changes to the collection have been made. Useless when working locally.|
+|`AUTO_LOAD_DATA`| whether the client should try to load data from the server on start.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
 |`COLLECTION_FILE_PATH`| points to the `collection.json` file which contains the Standard Collection.|
