@@ -10,6 +10,7 @@
 - Make dynamic songlist generation work for any number of songs
 
 ## Bugs Under Supervision
+- Collection editor does not display song urls
 ## Improvements
 - Exporting should block rest of the app so another component's Environment#refresh() call does not wipe its temp files
 - Exporting could utilize multithreading = HTML and PDF segments can be created simultaneously on multiple threads, final joining can be done one a single thread
