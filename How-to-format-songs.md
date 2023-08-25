@@ -1,5 +1,5 @@
 # How to format songs
-Songs are stored in HTML format and rendered through a WebView. When you create a song, the program will automatically generate a new song HTML file from template. (Default template is stored at `/resources/templates/song.html`).
+Songs are stored in [HTML](https://www.w3schools.com/html/) format and rendered through a WebView. When you create a song, the program will automatically generate a new song HTML file from template. (Default template is stored at `/resources/templates/song.html`).
 
 The template contains a base layout for the song which you can freely edit, however there are some conditions to the format for the song to be displayed properly.
 ## Song HTML Document Specification
@@ -52,7 +52,7 @@ An example of a line with both chords and lyrics may look like this:
 ```
 You can add an arbitrary number of such lines behind each other and they will all display as a verse.
 ### Verses
-You can close a verse by add a `<br>` element after a `line` `<span>` element. The next `line` `<span>` element you add will appear with indentation, visually telling us it is a new verse.
+You can close a verse by adding a `<br>` element after a `line` `<span>` element. The next `line` `<span>` element you add will appear with indentation, visually telling us it is a new verse.
 
 Such a transition between verse may look like this:
 ```html
@@ -66,3 +66,20 @@ Such a transition between verse may look like this:
 <span class="lyrics">R: Hej hou, hej hou, nač chodit do války,</span>
 </span>
 ```
+### Spacing
+The entire content of song chords and lyrics must be wrapped in a `<pre>` element that has a class `song-text`. This ensures than any spaces you make between words and chords will be preserved and not stripped off by the WebView.
+
+Space between verses can be moderated in a different manner. The entire songbook (anything that gets into the WebView) is styled using [CSS](https://www.w3schools.com/Css/). The stylesheet (is by default at `/resources/css/style.css`) has several predefined classes we can apply on the first `line` `<span>` of the verse to change the margin.
+
+For example this verse will have smaller space between itself and the one before him:
+```
+<br>
+<span class="line small-br">
+<span class="lyrics">2. A v jeho blízkosti se náhle zdá,</span>
+</span>
+<span class="line">
+<span class="lyrics">   že létat v oblacích se málem dá,</span>
+</span>
+```
+
+
