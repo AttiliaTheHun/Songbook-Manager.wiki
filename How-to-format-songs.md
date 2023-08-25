@@ -84,15 +84,15 @@ For example this verse will have smaller space between itself and the one before
 
 | class | margin-top |
 | ----- | ---------- |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
-| ultra-small-br | -100px |
+| `ultra-small-br` | -100px |
+| `very-small-br` | -80px |
+| `small-br` | -70px |
+| `smaller-br` | -55px |
+| `little-smaller-br` | -50px |
+| `line` default | -45px |
+| `little-bigger-br` | 5px |
+| `bigger-br` | 15px |
+| `big-br` | 30px |
+| `very-big-br` | 50px |
+| `ultra-big-br` | 70px |
 
