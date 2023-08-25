@@ -72,7 +72,7 @@ The entire content of song chords and lyrics must be wrapped in a `<pre>` elemen
 Space between verses can be moderated in a different manner. The entire songbook (anything that gets into the WebView) is styled using [CSS](https://www.w3schools.com/Css/). The stylesheet (is by default at `/resources/css/style.css`) has several predefined classes we can apply on the first `line` `<span>` of the verse to change the margin.
 
 For example this verse will have smaller space between itself and the one before him:
-```
+```html
 <br>
 <span class="line small-br">
 <span class="lyrics">2. A v jeho blízkosti se náhle zdá,</span>
@@ -82,4 +82,17 @@ For example this verse will have smaller space between itself and the one before
 </span>
 ```
 
+| class | margin-top |
+| ----- | ---------- |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
+| ultra-small-br | -100px |
 
