@@ -11,7 +11,7 @@
 Might be possible to use `<meta>` tags inside `<head/>` so this information does not get rendered.
 
 ## Bugs Under Supervision
-- Collection editor does not display song urls
+- ~~Collection editor does not display song urls~~
 ## Improvements
 - Exporting should block rest of the app so another component's Environment#refresh() call does not wipe its temp files
 - Exporting could utilize multithreading = HTML and PDF segments can be created simultaneously on multiple threads, final joining can be done one a single thread
