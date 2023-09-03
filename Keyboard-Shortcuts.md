@@ -4,8 +4,8 @@ The desktop client offers a number of keyboard shortcuts to simplify and quicken
 ## Main Window
 Main window is the window where you see a page of the actual songbook and which has a menu on the left.<br>
 ### Available shortcuts:
-- **Left Arrow / Page Down (SOON™️)** - turn one page to the left
-- **Right Arrow / Page Up (SOON™️)** - turn one page to the right
+- **Left Arrow / Page Down** - turn one page to the left
+- **Right Arrow / Page Up** - turn one page to the right
 - **Ctrl + S** - save data
 - **Ctrl + L** - load data
 - **Ctrl + R** - refresh
