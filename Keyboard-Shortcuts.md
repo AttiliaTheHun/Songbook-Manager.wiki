@@ -9,6 +9,7 @@ Main window is the window where you see a page of the actual songbook and which 
 - **Ctrl + S** - save data
 - **Ctrl + L** - load data
 - **Ctrl + R** - refresh
+- **Ctrl + H** - open GitHub wiki (help)
 - **Ctrl + O** - open associated links
 - **Ctrl + [Numpad keys]** - change song1 id (SOON™️)
 - **Alt + [Numpad keys]** - change song2 id (SOON™️)
