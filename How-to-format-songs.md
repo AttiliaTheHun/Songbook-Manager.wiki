@@ -136,7 +136,8 @@ Sometimes the song is too long that it simply won't fit even if you downscale th
 
 The formatting is rather simple though:
 1. You need to find a line that looks like this:
-```html <div class="song-text-wrapper short-song">
+```html
+<div class="song-text-wrapper short-song">
 ```
 In the default template it is located right under the `song-author` `<h4>`.
 
