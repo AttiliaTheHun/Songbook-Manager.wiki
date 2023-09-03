@@ -17,4 +17,5 @@ Collection Editor is a window you can open through the `Edit` button in the menu
 
 From the Collection Editor you can manage your songs. You can edit their records or delete them and of course you can add new songs.
 ![obrazek](https://github.com/AttiliaTheHun/Songbook-Manager/assets/37469561/d3b92bbd-1fd7-47ea-86bf-c2b2610b54dd)
+
 First you need to select a song in the list and then you can use the toolbar buttons. Your selected song is marked by blue background. Songs that are marked as `not active` are displayed with dark gray background.
