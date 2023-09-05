@@ -4,3 +4,4 @@
 - [Creating custom collection](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Creating-Custom-Collection)
 - [Keyboard Shortcuts](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts)
 - [Deleting Multiple Songs At Once](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Delete-Multiple-Songs-At-Once)
+- [What is a Shadow Song](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/What-is-a-Shadow-Song)
