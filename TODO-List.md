@@ -2,7 +2,6 @@
 ## Planned Features
 - When saving remotely, notify about remote data overwrite
 - When loading remotely, notify about local data overwrite
-- Substitue a blank page whenever formal collection has an odd number of elements so the last song gets displayed, too (must not be part of the collection itself)
 - Implements all promised [Keyboard Shortcuts](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts)
 - Preview PDF action and buttons
 - View in Browser button
