@@ -24,4 +24,4 @@ Collection Editor is the window which pops up when you click the 'Edit' button i
 HTML Editor is the window you can edit your songs in. It opens upon clicking 'Edit HTML' button.
 ### Available shortcuts:
 - **Ctrl + S** - save data
-- **Shift** - skip exit dialog (SOON™️ currently works with *Ctrl* key)
+- **Shift** - skip exit dialog
