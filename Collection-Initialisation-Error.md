@@ -11,3 +11,5 @@ This should get fixed by deleting your `collection.json` file and restarting the
 
 ![obrazek](https://github.com/AttiliaTheHun/Songbook-Manager/assets/37469561/ba086378-8bdb-4d59-8efd-b74200f6d7cb)
 
+Of course for easter collection you must delete `easter_collection.json`.
+
