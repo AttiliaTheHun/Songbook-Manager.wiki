@@ -8,6 +8,7 @@
 - ~~Collection editor does not display song urls~~
 - When you create a new song which is currently being shadowed and you are on the last page of the songbook, refreshing does not destroy the Shadow and show the real song
 - Code Editor does not allow you to type and needs to be minimized and maximed again for some reason
+- Output PDF does not have the `frontpage.png`
 ## Improvements
 - Exporting could utilize multithreading = HTML and PDF segments can be created simultaneously on multiple threads, final joining can be done one a single thread
 - Handle song being deleted when it has an editor window open
