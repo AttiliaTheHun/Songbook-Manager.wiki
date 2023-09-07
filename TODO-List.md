@@ -3,11 +3,6 @@
 - When saving remotely, notify about remote data overwrite
 - When loading remotely, notify about local data overwrite
 - Implements all promised [Keyboard Shortcuts](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts)
-- Preview PDF action and buttons
-- View in Browser button
-- Interwine Song name in the collection and the song file if enabled in settings
-- Include the active status and the url into the HTML file so it does not get lost along with collection.json?<br>
-Might be possible to use `<meta>` tags inside `<head/>` so this information does not get rendered.
 
 ## Bugs Under Supervision
 - ~~Collection editor does not display song urls~~
