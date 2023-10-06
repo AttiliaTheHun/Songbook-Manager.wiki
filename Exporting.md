@@ -8,7 +8,6 @@ Those are the export options the application offers. For exporting the applicati
 
 ![obrazek](https://github.com/AttiliaTheHun/Songbook-Manager/assets/37469561/d6b337e5-c937-467c-9db1-f59ee0912ac4)
 
-❗❗❗  While the export is being processed, you should not perform any data altering operation (adding or editing songs, loading songbooks, switching collections) to prevent weird behavior or crashes. Simple song/collection browsing should be fine.
 ## Singlepage PDF (A4)
 This export option outputs a PDF file with one page for one song ration. In other words eavh song is printed to its own vertically oriented A4 page.
 ## Printable PDF (A5)
