@@ -2,7 +2,7 @@
 ## Planned Features
 - When saving remotely, notify about remote data overwrite
 - When loading remotely, notify about local data overwrite
-- Implements all promised [Keyboard Shortcuts](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts)
+- Implement all promised [Keyboard Shortcuts](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts)
 
 ## Bugs Under Supervision
 - ~~Collection editor does not display song urls~~
@@ -12,8 +12,8 @@
 ## Improvements
 - Exporting could utilize multithreading = HTML and PDF segments can be created simultaneously on multiple threads, final joining can be done one a single thread
 - Handle song being deleted when it has an editor window open
-- Only one editor window per song to prevent data loses
-- Use JavaFX over Swing
-- Utilise [Key Binding API](https://docs.oracle.com/javase/tutorial/uiswing/misc/keybinding.html) instead of listeners
+- ~~Only one editor window per song to prevent data loses~~
+- ~~Use JavaFX over Swing~~
+- ~~Utilise [Key Binding API](https://docs.oracle.com/javase/tutorial/uiswing/misc/keybinding.html) instead of listeners~~
 - Learn to do and implement unit testing
 ## Other
