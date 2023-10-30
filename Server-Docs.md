@@ -10,3 +10,5 @@ The Songbook Manager server framework library. [Reference](https://github.com/At
 Server resources folder. It is not interchangeable with the client's resources folder. [Reference](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/resources/)
 ## frontend
 The visuals of the server. [Reference](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/frontend/)
+## /files
+Static files to be served to clients or visitors.
