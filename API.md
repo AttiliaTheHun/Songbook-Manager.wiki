@@ -1,22 +1,16 @@
-Following is list of the API routes and explanation of their significance.
-# /data/version.php
-Gives the `version_timestamp`. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/version.php)
-# /data/hash.php
-Gives SHA-256 hash of the remote `data.zip` file. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/hash.php)
-# /data/index.php
-Gives the songbook index. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/index.php)
-# /data/download.php
+Following is the complete list of API routes the web server as given provides for interaction. They are all accessible at `http(s)://your-server-address.your-domain/api/x`.
+# /data/version-timestamp/
+Returns the `version_timestamp`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/version-timestamp.php)
+# /data/index/
+Returns the songbook index. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/index.php)
+# /data/download/
 Sends a data file generated based on the request index. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/download.php)
-# /data/upload.php
+# /data/upload/
 Updates stored songbook data based on the request index. Required permission: `WRITE`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/version.php)
-# /resources/download.php
-Sends a `resources.zip` zip. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/resources/download.php)
-# /resources/version.php
-Gives the resources `version_timestamp`. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/resources/download.php)
-# /scripts/download.php
-Sends a `scripts.zip` zip. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/scripts/download.php)
-# /scripts/version.php
-Gives the scripts `version_timestamp`. Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/scripts/version.php)
+# /resources/download/
+Returns a `resources.zip` file. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/resources/download.php)
+# /scripts/download/
+Returns a `scripts.zip` file. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/scripts/download.php)
 # /keys.php
 [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/keys.php)
 # /song-data.php
