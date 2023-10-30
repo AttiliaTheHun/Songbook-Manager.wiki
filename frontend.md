@@ -1,0 +1,16 @@
+# Server frontend
+The server in default configuration features two pages that are browsable through the HTTP (web browser). It also has several custom error pages.
+## homepage.php
+The root directory index and the server landing page. Under the default layout, this page contains a logo with the title, a Browse songbook button, links to downloadable PDF files, license notices and Songbook Manager footer with low-profile advertisement.
+
+You can edit this file as you would any other HTML file, but be careful not to interfere with any JavaScript or PHP functions within the file. It is possible to disable the homepage in [server settings]().
+## pageview.php
+This is a PHP script file that generates page of the songbook (the feature we call An online preview). We do not recommend touching this one. However, you may edit the template that is located under `/resources/templates/pageview.html`. Be sure to make a visual checkout of different song though! If you need, you can also modify the stylesheet under `/resources/css/style.css`, but be aware that this stylesheet is used on other pages, too. For safe styling, you can modify this stylesheet: `/resources/css/style_pageview.css`, which is used on this page only.
+## Error pages
+Error pages are stored under `/resources/pages/`. You may modify them freely as long as you do not change their file names.
+### 401.html
+The Error n. 401 means that you do not have the permission to access the location you are trying to. Usually you need to log in. [Learn more](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401)
+### 403.html
+The Error n. 403 means the target location is not meant to be accessed in this way (over HTTP/browser). [Learn more](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403)
+### 404.html
+The Error n. 404 means there is nothing on the URL you are trying to access. It can be a typo or and old link. [Learn more](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
