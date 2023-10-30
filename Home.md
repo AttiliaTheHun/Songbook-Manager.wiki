@@ -8,7 +8,7 @@ The manager comes as a Java application that can do all the cool things we promi
 - Song collection management, ability to add and remove songs as you need as well as to hide them from the songbook to save them for later
 - Plugins to generate a songbook frontpage or a songlist page
 - Simple built-in code editor for song HTML edits
-- Easy export to a PDF file of chosen format (singlepage A4, songbook page A5, two-sized print preformated A5)
+- Easy export to a PDF file of chosen format (singlepage A4, songbook page A5, two-sided print preformated A5)
 - Undemanding Version Control System for collaboration, backup and restore purposes
 - Web preview of the songbook
 ## Requirements
