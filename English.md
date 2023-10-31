@@ -4,7 +4,7 @@
 - [Song Collection](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Song-Collection)
 - [How to format songs](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/How-to-format-songs)
 - [Editing Templates](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Editing-Templates)
-- [Settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Settings)
+- [Settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Client-Settings)
 - [Plugins](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Plugins)
 - [Saving and Loading Data](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Saving-and-Loading-Data)
 - [Exporting](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Exporting)
