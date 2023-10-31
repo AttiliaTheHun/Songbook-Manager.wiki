@@ -1,5 +1,7 @@
 # Server Documentation
 The Songbook Manager server is an application programmed in PHP. Due to this fact it does not have a unitary project structure or actually any order at all.
+
+If you are looking for a resource about server configuration, see [Advaced setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Advanced-Setup/).
 ## api
 The Application Programmable Interface that is open for Songbook Manager clients. [Reference](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Server-API/)
 ## data
