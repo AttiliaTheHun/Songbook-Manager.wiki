@@ -1,5 +1,5 @@
 # Server lib
-The Songbook Manager server library is a collection of embeddable `.php` files with predefined functions.
+The Songbook Manager server library is a collection of embeddable `.php` files with predefined functions. By default configuration, the `/lib` folder is not accessible over HTTP, resulting in [Error 403](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403).
 ## init_session.php
 Loads necessary data for the online preview of the songbook. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/lib/init_session.php)
 ## lib_action_log.php
