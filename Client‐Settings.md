@@ -1,4 +1,4 @@
-# Settings
+# Client Settings
 Upon the first run the program creates a file called `settings.json`. Since then as long as the file exists and is of correct format it is used as a source of settings. (The program won't tell you the settings are corrupt, he will go back to the default values but trust me, there will be cues.)
 
 The settings are stored in JSON format and contain many important values. Bellow is a complete list and explanation of every accepted setting. Nevertheless we recommend not to alter the settings unless you are sure what you are doing. (For example you have been directed here from the [Advanced Setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Advanced-Setup) section)
