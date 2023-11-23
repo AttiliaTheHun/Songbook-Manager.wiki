@@ -15,23 +15,23 @@ One of the core features of the Songbook Manager program is to create a printabl
       "defaultExportFileName": "DefaultExport.pdf",
       "printableExportFileName": "PrintableExport.pdf",
       "singlepageExportFileName": "SinglepageExport.pdf"
-    }
+}
 ```
 ## Plugin management
 Currently there is only a little space to manage the plugins. In your `settings.json` file you can disable a plugin by setting its `enabled` property to `false`. You can re-enable by setting it to `true` again. Some plugins may have other settings that should be covered along with the plugin introduction
 
 Enable Frontpage plugin:
 ```json
- "Frontpage": {
-      "enabled": true
-    }
+"Frontpage": {
+    "enabled": true
+}
 ```
 
 Disable Frontpage plugin:
 ```json
- "Frontpage": {
-      "enabled": false
-    }
+"Frontpage": {
+     "enabled": false
+}
 ```
 
 In the future, we may have a fully-integrated plugin manager inside the client with more options and of course more plugins.
