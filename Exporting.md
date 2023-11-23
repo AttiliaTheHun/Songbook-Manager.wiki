@@ -4,7 +4,7 @@ When you click on the "Export PDF" button in the Main Window, you get the follow
 - Printable PDF (A5)
 - Default PDF (A5)
 
-Those are the export options the application offers. For exporting the application uses the currently selected collection and omits deactivated songs.
+Those are the export options the application offers. For exporting the application uses the currently selected collection and omits deactivated songs. The export feature is implemented as a plugin and can be configured as such. See [Plugins](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Plugins/).
 
 ![obrazek](https://github.com/AttiliaTheHun/Songbook-Manager/assets/37469561/d6b337e5-c937-467c-9db1-f59ee0912ac4)
 
