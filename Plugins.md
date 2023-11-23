@@ -1,5 +1,9 @@
 # Plugins
-The songbook can be enhanced by a set of plugins that are included in the client installation.
+The Songbook Manager comes with a number of preinstaled plugins that enhance the songbook:
+* [Frontpage plugin](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Exporting/_edit)
+* [Dynamic Songlist plugin](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Exporting/_edit)
+* [Export plugin](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Exporting/_edit)
+* [AuthorAlignCenter plugin]() (SOON:tm:)
 ### Frontpage plugin
 The Frontpage plugin adds a frontpage to your songbook. The frontpage is an HTML file you are free to edit. You can find it under `/resources/templates/frontpage.html`. By default it is set to display the image stored under `/resources/assets/icon.png`, so you can either replace the image or completely redo the template to best fit your likings.
 ### DynamicSonglist plugin
