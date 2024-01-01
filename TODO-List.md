@@ -19,3 +19,5 @@
 - Learn to do and implement unit testing
 ## Ideas
 - Plugin Manager window 
+- Setting Manager Window
+- Scripts are marked fro removal as the Export will be done in Java once again, but maybe we could save the infrastructure, improve it and in the future for example have a simple script manager that will manage some handy Python scripts or idk
