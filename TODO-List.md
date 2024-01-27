@@ -2,8 +2,6 @@
 ## Planned Features
 - When saving remotely, notify about remote data overwrite
 - When loading remotely, notify about local data overwrite
-- ~~Implement all promised [Keyboard Shortcuts](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts)~~
-- Reimplement Exporting as a Plugin with more options of obtaining the PDF
 ## Bugs Under Supervision
 - When you create a new song which is currently being shadowed and you are on the last page of the songbook, refreshing does not destroy the Shadow and show the real song
 - Code Editor does not allow you to type and needs to be minimized and maximed again for some reason
@@ -11,11 +9,11 @@
 - Exporting could utilize multithreading = HTML and PDF segments can be created simultaneously on multiple threads, final joining can be done one a single thread
 - ~~Handle song being deleted when it has an editor window open~~
 - ~~Only one editor window per song to prevent data loses~~
-- ~~Use JavaFX over Swing~~
-- ~~Utilise [Key Binding API](https://docs.oracle.com/javase/tutorial/uiswing/misc/keybinding.html) instead of listeners~~
 - Implement unit tests
 - Test Exporting using Chromium browser
 - Test exporting on Linux
+- Fill more pages in the wiki
+- Take care of licensing stuff
 ## Ideas
 - Plugin Manager window 
 - Setting Manager Window
