@@ -10,13 +10,15 @@ Main window is the window where you see a page of the actual songbook along with
 - **Ctrl + R** - refresh
 - **Ctrl + H** - open GitHub wiki (help)
 - **Ctrl + O** - open associated links
+- **Ctrl + N** - adds a new song
 ## Collection Editor
 Collection Editor is the window which pops up when you click the 'Edit' button in the Main Window. It contains a listview and a toolbar of buttons in the bottom.
 ### Available shortcuts:
 - **Delete** - delete selected item 
 - **Ctrl + R** - refresh list
-- hold **Shift** - skip delete dialog
-- hold **Ctrl** - when browsing standard collection, the 'Add New Song' button creates an easter egg version of the selected song
+- **Shift + Delete** - deletes currently selected song without confirmation dialog
+- **Ctrl + N** - adds a new song
+- **Ctrl + Shift + N** - adds an easter version of the currently selected song
 ## HTML Editor
 HTML Editor is the window you can edit your songs in. It opens upon clicking 'Edit HTML' button.
 ### Available shortcuts:
