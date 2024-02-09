@@ -7,5 +7,6 @@
   - [English](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/English)
 - [FAQs](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/FAQ)
 - [Troubleshooting](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Troubleshooting)
+- [Glossary](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Glossary)
 - [Contributing](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Contributing)
 
