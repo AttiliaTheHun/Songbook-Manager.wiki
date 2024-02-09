@@ -14,7 +14,7 @@
 - addSongDialog() input verification
 - save settings more often
 - fix plugin loading
-- something like a plugin where you can have song-title<hr>song-author all these centered for an alternative look, should be doable with CSS manipulation (a class maybe?)
+- something like a plugin where you can have song-title\<hr>song-author all these centered for an alternative look, should be doable with CSS manipulation (a class maybe?)
 - implement NodeJS and Puppeteer stuff for last-resort exporting
 - make it so that DynamicSonglist does not generate so often, simply Environment.refresh() when its source collection cahnges
 - implement some kind of secure token vault and figure out which class handles the tokens and stuff
