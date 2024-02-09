@@ -6,7 +6,7 @@ To use SongbookManager you do not need to become a full-stack web developer, all
 - [More beginner-friendly HTML basics article](https://www.w3schools.com/html/html_intro.asp)
 - [Less beginner-friendly CSS basics article](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics)
 - [Intro into HTML & CSS - Khan Academy (Youtube playlist)](https://www.youtube.com/playlist?list=PLSQl0a2vh4HCBmRZHT4JoGFFFRHDqnp2j)
-## Important concepts (for editing song)
+## Important concepts (for editing songs)
 - [HTML (CSS) classes & ids](https://blog.hubspot.com/website/what-is-css-class)
 - [HTML \<div> element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
 - [HTML \<pre> element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre)
