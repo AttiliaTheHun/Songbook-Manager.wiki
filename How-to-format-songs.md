@@ -1,3 +1,4 @@
+If you are unfamiliar with HTML and CSS, [here are some basic resources](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/HTML%E2%80%90CSS%E2%80%90Basics).
 # How to format songs
 Songs are stored in [HTML](https://www.w3schools.com/html/) format and rendered through a WebView. When you create a song, the program will automatically generate a new song HTML file from template. (Default template is stored at `/resources/templates/song.html`).
 
