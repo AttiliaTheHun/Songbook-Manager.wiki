@@ -1,9 +1,9 @@
 # Server frontend
 The server in default configuration features two pages that are browsable through the HTTP (web browser). It also has several custom error pages.
 ## homepage.php
-The root directory index and the server landing page. Under the default layout, this page contains a logo with the title, a Browse songbook button, links to downloadable PDF files, license notices and Songbook Manager footer with low-profile advertisement.
+The root directory index and the server landing page. Under the default layout, this page contains a logo with the title, a "Browse songbook" button, links to downloadable PDF files, license notices and SongbookManager footer with low-profile advertisement.
 
-You can edit this file as you would any other HTML file, but be careful not to interfere with any JavaScript or PHP functions within the file. You may want to translate the Export files links. It is possible to disable the homepage in [server settings](). [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/homepage.php)
+You can edit this file as you would any other HTML file, but be careful not to interfere with any PHP functions within the file. You may want to translate the Export files links. It is possible to disable the homepage in [server settings](). [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/homepage.php)
 ## pageview.php
 This is a PHP script file that generates page of the songbook (the feature we call An online preview). We do not recommend touching this one. However, you may edit the template that is located under `/resources/templates/pageview.html`. Be sure to make a visual checkout of different songs though! If you need, you can also modify the stylesheet under `/resources/css/style.css`, but be aware that this stylesheet is used on other pages, too. For safe styling, you can modify this stylesheet: `/resources/css/style_pageview.css`, which is used on this page only.
 ### usage
