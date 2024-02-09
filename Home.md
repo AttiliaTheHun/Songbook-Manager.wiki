@@ -1,5 +1,5 @@
-# Songbook Manager Wiki
-Songbook Manager is a simple program for creation and management of a printable songbook. The songbook is formatted using HTML, each song having a separate file. In ideal cases, one song fits one A5 page giving you an easy-to-use yet powerful tool to create and manage a songbook of your own, being able to quickly materialize it through printing.
+# SongbookManager Wiki
+SongbookManager is a simple program for creation and management of a printable songbook. The songbook is formatted using HTML, each song having a separate file. In ideal cases, one song fits one A5 page giving you an easy-to-use yet powerful tool to create and manage a songbook of your own, being able to quickly materialize it through printing.
 
 // Demonstration and show-off screenshots
 
