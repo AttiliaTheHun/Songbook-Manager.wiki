@@ -1,10 +1,10 @@
-# Songbook Manager VCS
-The Songbook Manager ships with a simple built-in Version Control System which is not nearly perfect, but should allow for simple collaboration and backups without sacrificing much performance and safety.
+# SongbookManager VCS
+The SongbookManager ships with a simple built-in Version Control System which is not nearly perfect, but should allow for easy collaboration and backups without sacrificing much of performance and safety.
 ## Features
 - Basic Token authentication
 - Automatic resolution of modified files in the remote version
 - Automatic resolution of the modified files in the local version
-- Update only modified files
+- Updates only modified files
 - An option to keep track of remote changes and revert them
 ## Weak points
 Unlike Git for example, this VCS does not work with deltas and edits. It replaces modified files as wholes, meaning there is no room to merge local and remote changes to the same file.
