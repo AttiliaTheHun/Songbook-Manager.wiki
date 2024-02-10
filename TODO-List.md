@@ -35,3 +35,4 @@
 - ~~implement the action log~~
 - implement the backup/restore architecture, enable full/differential/incremental?
 - maybe create an administration page where you can backup/restore & manage tokens (maybe just create necessary API routes and then imlplement this as a Master VCS Editor where you can do these from the client with comfort (+ it will work cuz it is Java)
+- preview Frontpage and DynamicSonglist
