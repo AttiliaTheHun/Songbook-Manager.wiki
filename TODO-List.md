@@ -28,10 +28,10 @@
 - Scripts are marked for removal as the Export will be done in Java once again, but maybe we could save the infrastructure, improve it and in the future for example have a simple script manager that will manage some handy Python scripts or idk
 
 # TODO (Server)
-- when preview (pageview) disabled, homepage should not display the "Browse songbook" button
-- implements the strings.xml architecture so that homepage and pageview can be easily edited/localized without the need to alter the source code
-- when homepage is disabled, the URL should redirect to pageview (if enabled)
+- ~~when preview (pageview) disabled, homepage should not display the "Browse songbook" button~~
+- ~~implement the strings.xml architecture so that homepage and pageview can be easily edited/localized without the need to alter the source code~~
+- ~~when homepage is disabled, the URL should redirect to pageview (if enabled)~~
 - eventually implement token hashing so we enhance the security a little
-- implement the action log
+- ~~implement the action log~~
 - implement the backup/restore architecture, enable full/differential/incremental?
 - maybe create an administration page where you can backup/restore & manage tokens (maybe just create necessary API routes and then imlplement this as a Master VCS Editor where you can do these from the client with comfort (+ it will work cuz it is Java)
