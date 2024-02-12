@@ -1,6 +1,6 @@
 # Backup
 ## Automatic backup
-The server can be configured to automatically backup the remote songbook before performing any remote save operations. This can be done in server settings.
+The server can be configured to automatically backup the remote songbook before performing any remote save operations. This can be done in [server settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Server-Settings).
 ### Automatic backup modes
 The automatic backup can be done in two ways: `COMPLETE` and `INVERSE`.
 #### Complete backup
