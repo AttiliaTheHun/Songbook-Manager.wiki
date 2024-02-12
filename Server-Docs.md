@@ -14,3 +14,8 @@ Server resources folder. It is not interchangeable with the client's resources f
 The visuals of the server. [Reference](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Server-Frontend/)
 ## /files
 Static files to be served to clients or visitors.
+# More related pages
+- [Advanced setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Advanced-Setup/)
+- [Server Backup and Restore](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Server-backup-and-Restore/)
+- [Server settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Server-Settings)
+- [Version Control System](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Version-Control-System)
