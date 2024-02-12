@@ -4,6 +4,8 @@ SongbookManager is a simple program for creation and management of a printable s
 // Demonstration and show-off screenshots
 
 The manager comes as a Java application that can do all the cool things we promised. However to enable some more features, you need to configure a webserver the Java client will communicate with. The webserver allows you to save & load data from it, allowing collaboration between multiple people and also to remotely backup your songbook. Moreover as the songbook is being created in HTML, the webserver by default hosts your songbook over the HTTP protocol so you can easily share it with friends just by passing a URL address, no installation whatsoever!
+
+For a complete list of features see [the great list](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/The-Great-List).
 ## Features
 - Song collection management, ability to add and remove songs as you need as well as to hide them from the songbook to save them for later
 - Plugins to generate a songbook frontpage or a songlist page
