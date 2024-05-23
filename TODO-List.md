@@ -26,6 +26,7 @@
 - Plugin Manager window 
 - Setting Manager Window
 - Scripts are marked for removal as the Export will be done in Java once again, but maybe we could save the infrastructure, improve it and in the future for example have a simple script manager that will manage some handy Python scripts or idk
+- Markdown and Tex support alongside HTML?
 
 # TODO (Server)
 - ~~when preview (pageview) disabled, homepage should not display the "Browse songbook" button~~
