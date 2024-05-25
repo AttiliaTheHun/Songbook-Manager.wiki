@@ -7,24 +7,19 @@
 - [x] regenerate collection from song files
 - [x] easter collection support
 ### Import and Export
-- [ ] save songbook locally to `.zip` file (planned for Alpha)
-- [ ] load songbook locally from `.zip` file (planned for Alpha)
+- [x] save songbook locally to `.zip` file
+- [x] load songbook locally from `.zip` file
 - [ ] save songbook remotely (planned for Alpha)
 - [ ] load songbook remotely (planned for Alpha)
 - [ ] export to `.pdf` file (planned for Alpha)
-### Plugins
-- [x] Plugin to add a frontpage to the songbook
-- [x] Plugin for dynamic generation of a songlist/table of contents
-- [ ] Plugin for optional export options (planned for Alpha)
-- [ ] Song Mark-Up Language plugin for abstraction over HTML
-- [ ] A window for plugin management (planned for Alpha)
-- [ ] Automatically load all plugins on start-up (planned for Alpha)
 ### General
 - [ ] command line interface for basic tasks like exporting/importing
-- [ ] A window to manage settings (planned for Alpha)
-- [ ] Script management framework (Lua, Python or Node.js)
+- [ ] Script management framework (Lua or Python)
 - [ ] Master VCS windows to directly interact with remote server API endpoints
 - [ ] secure authentication token vault (planned for Alpha)
+- [x] option to add a frontpage to the songbook
+- [x] option dynamic generation of a songlist/table of contents
+- [ ] Song Mark-Up Language for abstraction over HTML
 ## Server (Remote)
 - [x] configurable homepage
 - [x] online preview of the songbook
