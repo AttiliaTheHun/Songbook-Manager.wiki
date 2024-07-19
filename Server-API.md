@@ -1,29 +1,40 @@
 Following is the complete list of API routes the web server as given provides for interaction. They are all accessible at `http(s)://your-server-address.your-domain/api/x` where `x` naturally means the target endpoint.
 
-# /data/version-timestamp/ [GET]
-Returns the `version_timestamp`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/version-timestamp.php)
+# /version-timestamp/ [GET]
+Returns the `version_timestamp` in the form of number (long). [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/version-timestamp.php)
 
-# /data/index/ [GET]
-Returns the songbook index. 
+# /index/ [GET]
+Returns the [songbook index](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Songbook-Index/). 
 
-Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/index.php)
+Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/index.php)
 
-# /data/download/ [GET]
-Sends a data file (`.zip`) generated based on the request index. If no request index is provided, the server will respond with a data file of the whole songbook. 
+# /data/
+This endpoint allows for songbook data download and upload.
 
-Required permission: `READ`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/download.php)
+## Uploading data
+For uploading, a `POST` request with authentication token must be sent. Furthermore the request body must contain a `.zip` file with the corresponding data and the [request index](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Partial-Indices/). Possible response codes are
+- `201` on success
+- `400` if the request has no body or if the request cannot be processed
+- `401` if a token without `WRITE` permission was used
+- `503` if there is a serious configuration issue on the server
 
-# /data/upload/ [POST]
-Updates stored songbook data based on the request index. The script is expecting a `.zip` which contains the request index under `index.json`. If no such index is found, no action is taken. On success [HTTP 201](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/201) is returned.
+## Downloading data
+For downloading, a `GET` request with authentication token must be sent. The server should respond with a  `load_request.zip` file. If the request has no body, this file will contain the entire remote songbook. It is possible to specify the files to be downloaded by sending a [load index](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Partial-Indices/) in the request body. Possible response codes are
+- `200` on success
+- `400` if the request index can not be parsed or the HTTP headers are incorrect
+- `401` if a token without `READ` permission was used
+- `503` if there is a serious configuration issue on the server
 
-Required permission: `WRITE`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/version.php)
+The server will return `405` [Method not allowed](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/405) if another HTTP method is used.
 
-# /resources/download/ [GET]
-Returns a `resources.zip` file. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/resources/download.php)
+[Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data.php), [upload.php](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/upload.php), [download.php](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/data/download.php)
 
-[Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/resources/download.php)
+# /resources/ [GET]
+Returns a `resources.zip` file. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/resources.php)
 
-# /backup/backup/ [POST]
+// TODO:
+
+# /backups [POST]
 Creates a complete backup of the songbook. Returns [HTTP 201](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/201) code with "Backup created under '$filename'" message upon success.
 
 Required permission: `BACKUP`. [Source code](https://github.com/AttiliaTheHun/Songbook-Manager/blob/master/web/api/backup/backup.php)
