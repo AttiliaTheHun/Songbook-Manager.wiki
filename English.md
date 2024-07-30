@@ -1,6 +1,7 @@
 # User Guide
 - [Basic Setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Basic-Setup)
 - [Advanced Setup](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Advanced-Setup)
+- [Main Window](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Main-Window)
 - [Song Collection](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Song-Collection)
 - [How to format songs](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/How-to-format-songs)
 - [Editing Templates](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Editing-Templates)
