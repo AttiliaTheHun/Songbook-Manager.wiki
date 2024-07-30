@@ -11,12 +11,12 @@
 - [x] load songbook locally from `.zip` file
 - [ ] save songbook remotely (planned for Alpha)
 - [ ] load songbook remotely (planned for Alpha)
-- [ ] export to `.pdf` file (planned for Alpha)
+- [x] export to `.pdf` file
 ### General
 - [ ] command line interface for basic tasks like exporting/importing
-- [ ] Script management framework (Lua or Python)
-- [ ] Master VCS windows to directly interact with remote server API endpoints
-- [ ] secure authentication token vault (planned for Alpha)
+- [ ] Script management framework (Lua or Python) [Deprecated]
+- [x] Master VCS window to directly interact with remote server API endpoints
+- [x] secure authentication token vault
 - [x] option to add a frontpage to the songbook
 - [x] option dynamic generation of a songlist/table of contents
 - [ ] Song Mark-Up Language for abstraction over HTML
@@ -28,4 +28,4 @@
 - [x] basic token authentification for sensitive operations
 - [x] accept load requests from the clients and respond with the requested data (remote pull)
 - [x] accept save requests from the clients and update the data accordingly (remote push)
-- [ ] allow to manage authentification tokens and backups through the API
+- [x] allow to manage authentification tokens and backups through the API
