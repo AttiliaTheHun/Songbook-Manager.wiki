@@ -13,6 +13,8 @@ Main window is the window where you see a page of the actual songbook along with
 - **Ctrl + N** - adds a new song
 - **Ctrl + Alt + A** - Opens the remote [server admin panel](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts/)
 - **Ctrl + Alt + L** - Opens the log file
+- **Ctrl + Alt + S** - Opens the settings.
+- **Ctrl + Alt + Shift + S** - Opens recovery shell
 ## Collection Editor
 Collection Editor is the window which pops up when you click the 'Edit' button in the Main Window. It contains a listview and a toolbar of buttons in the bottom.
 ### Available shortcuts:
