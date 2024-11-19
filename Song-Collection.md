@@ -16,6 +16,20 @@ It is recommended to *deactivate* songs instead of deleting them, because you ma
 Collection Editor is a window you can open through the `Edit` button in the menu of the Main Window. It is located under the label *Collection*.
 
 From the Collection Editor you can manage your songs. You can edit their records or delete them and of course you can add new songs.
-![obrazek](https://github.com/AttiliaTheHun/Songbook-Manager/assets/37469561/d3b92bbd-1fd7-47ea-86bf-c2b2610b54dd)
+![image](https://github.com/user-attachments/assets/84aa322a-21ee-4620-a2f8-74e6911212bb)
 
-First you need to select a song in the list and then you can use the toolbar buttons. Your selected song is marked by blue background. Songs that are marked as `not active` are displayed with dark gray background.
+Here you can manage the collection using the toolbar on the bottom. In the listview, you can scroll through the songs and select a song by clicking on it.
+
+The `n` is simply the index in the collection when sorted alphabetically. The `name` is the name in the song database, it may differ from the title of the song HTML file. The `id` is the songs's unique identifier in the collection. It corresponds to the filename of the song. The `url` holds the associated link. The `active` checkbox shows whether the song is currently being displayed in the collection or it has been deactivated.
+
+The 'Edit Song Record' button lets you change the information about the song that is in the song database.
+
+The 'Edit Song HTML' button will open a code editor window for you where you can format the song.
+
+The 'Navigate to Song' button will show you the page with the song in the main window. It works only if the song collection is the same as the active collection.
+
+The 'Preview PDF' button will create and open a PDF file of the song. It will be oriented as portrait A4 page.
+
+The 'Delete Song' button deletes the song from the collection and also deletes the song's source file. Use `Shift + Delete` to skip the confirmation dialog.
+
+The 'Add New Song' button will add a new song to the collection.
