@@ -128,6 +128,7 @@ Such a transition between verse may look like this:
 <span class="lyrics">   jak válejí se líně a louskaj buráky.</span>
 </span>
 </span>
+
 <span class="verse">
 <span class="line>
 <span class="chords">                         C            G</span>
@@ -138,7 +139,7 @@ Such a transition between verse may look like this:
 ## Text columns
 By default, there is a single column of the song lyrics, as it is in the example shown earlier. The entire content of the songs has to be wrapped in a `<div>` element with the class `song-text-wrapper`. Inside this element, you can add multiple (one or two make sense) columns of the text and they will be given equal amount of space on the page.
 
-A column of text has to be wrapped in `<pre>` element that has the class `song-text-formatting`. This is necessary to keep the chords and lyrics in sync. This `<pre>` element has to be wrapped in a `<div>` element with the class `song-text-column` to ensure the entire portion of the text will be displayer on the right place.
+A column of text has to be wrapped in `<pre>` element that has the class `song-text-formatting`. This is necessary to keep the chords and lyrics in sync. This `<pre>` element has to be wrapped in a `<div>` element with the class `song-text-column` to ensure the entire portion of the text will be displayed on the right place.
 
 The example first shown has a single text column and that is what most songs will require. To create a second column, take a look a this snippet:
 ```html
@@ -173,12 +174,12 @@ I hope you get the idea. You will have to manually edit the top margins to make 
 
 ![image](https://github.com/user-attachments/assets/7a5aebfc-012b-4500-a75a-f94a9f5adfde)
 
-Even if you divide the content of the song inside two columns, you will generally still need to decrease the font size significanly.
+Even if you divide the content of the song inside two columns, you will generally still need to decrease the font size significantly.
 
 ## Changing the font size
-**It is important to note that you should not take the display of the song in the application for what the song actually looks like.** Try changing the size of the window to see what I mean. The application displays you the songs in a webview and webviews are responsive (since the 2000'). Therefore the song may look just fine in the application, perhaps because your high resolution can fit it all on the screen, but look completely messy when you print it on paper. **You should always use the preview feature (the PDF preview buttons) to look how the song will actually look when printed before changing the formatting.**
+**It is important to note that you should not take the display of the song in the application for what the song actually looks like.** Try changing the size of the window to see what I mean. The application displays you the songs in a webview and webviews are responsive (since the 2000'). Therefore the song may look just fine in the application, perhaps because your high resolution can fit it all on the screen, but look completely messy when you print it on paper. **You should always use the preview feature (the 'PDF preview' buttons) to see how the song will actually look when printed before changing the formatting.**
 
-This being sad, a very common problem is that the song is simply too long and a part of it is outside the page. This looks like this in the PDF file
+This being sad, a very common problem is that the song is simply too long and a part of it is outside the page. It looks like this in the PDF file
 ![image](https://github.com/user-attachments/assets/af9ffed9-22d7-4a44-9a22-e3c8d3745613)
 
 A part of the song (almost half in this case) is not there. This can be fixed by scaling down the font size and decreasing the empty space between the lines and verses. This is handled by the stylesheet in the form of additional CSS classes. The default font size of the browsers nowadays is `16px`. If you need to decrease the font size a litle, all you have to do is to add the class `font-size-15-px` to the `song` `<div>` element. The margins between verses and lines will be adjusted accordingly. There are further classes you can use:
@@ -213,5 +214,36 @@ where the top margin is manually set to zero. By default, the `verse` top margin
 Note that the `style="margin-top: 0px"` can be added to any element in the HTML document (and used to change different properties than just the top margin) so that you actually have complete control over the way the song will look. But since that is not always necessary and writing a special markup for every song would take too much time, there is the template with the predefined stylesheet to give you a solid toolbox.
 
 To see minor changes like chord alingment or the margin between two verses, you usually don't need to look at the preview PDF (which takes some time to process). The application will show you the changes you made to the song as soon as you save them (`Ctrl + S` in the Code Editor). Be sure to check the PDF in the end to make sure the song looks as you want it too though.
+
+## Tips and tricks
+### Dual chords
+Soetimes you may want to have two sets of chords in the same song, one transposed for example. This can be done by adding new chords into each of the `line` elements where you want the chords to be. However the second set of chords should have the class `chords2` instead of `chords`. The `chords2` class does not really exist and the seconds set of chords will look exactly the same as the lyrics, but see for yourself if that is a problem:
+![image](https://github.com/user-attachments/assets/9a425402-bde4-44d1-9af2-aae3bbfacc5e)
+```html
+<span class="line">
+<span class="chords2">       C F     Dm   C          G    F    G</span>
+<span class="chords">       F G     Am   F          C    G    C</span>
+<span class="lyrics">   but I can't help falling in love with you.</span>
+</span>
+```
+Notice how the second chords are shifted one character to the right. That is because the class name is longer, but there has to be the same number of spaces  to make sure the chords display at the same places.
+### Seeing the borders
+When the application displays the songs next to each other, you may sometimes want to know how much space is there in the midddle between the songs, to see if there is enough spaces between the end of the text and the start of the new song.
+
+You can add this code to any of the two songs to show you the borders:
+```html
+<style>
+.song {
+    border: 1px solid cyan;
+}
+</style>
+```
+
+result
+![image](https://github.com/user-attachments/assets/115e7d6e-a276-4b9b-b274-c59c43699f8f)
+You can use this trick on any other class like `line`, `song-text-column`, `song_author` and so on to see different borders, but be sure to chagne the color to differentiate one border from another.
+
+### Emphasize a song in the songlist
+In the previous exmample, you may have noticed that one song in the songlist (Seznam písní) is rendered in thick font as if it was more important. While it is not officially a feature, you may use this dirty trick to do the same. Putting text in `<b>` and `</b>` in HTML makes it to render as bold. If you name the song with these tags around the name, the webview will then parse these tags as actual HTML and display it bold. You will want to disable title binding in the [settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Client-Settings). The caveat is that these tags are now a name of the song in the database, so the song will be on the beginning of the list even if the content you see in the HTML should be somewhere else. In other words, it will break the alphabetical ordering for this song.
 
 *NOTE: This information applies only as long as you are using the default templates and stylesheets. Should you modify them, it is possible the behavior will be different. You can always download the default templates from github; the application will also download them if it does not found any templates on the startup.*
