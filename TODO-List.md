@@ -3,6 +3,8 @@
 - When saving remotely, notify about remote data overwrite
 - When loading remotely, notify about local data overwrite
 ## Bugs Under Supervision
+- some keyboard shortcuts are not working
+
 
 ## Improvements
 - Implement unit tests
@@ -15,6 +17,8 @@
 - make it so that DynamicSonglist does not generate so often, simply Environment.refresh() when its source collection changes
 - document CollectionInitialisationError (what is it, why does it happen)
 - remove the unnecessary files from the repository
+- token vault should use a random IV and save it alongside the token cipher text, this way one can achive actual security if he uses a custom ecnryption password
+- recovery shell
 
 ## Ideas
 - Scripts are marked for removal as the Export will be done in Java once again, but maybe we could save the infrastructure, improve it and in the future for example have a simple script manager that will manage some handy Python scripts or idk
