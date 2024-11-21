@@ -184,8 +184,34 @@ This being sad, a very common problem is that the song is simply too long and a 
 A part of the song (almost half in this case) is not there. This can be fixed by scaling down the font size and decreasing the empty space between the lines and verses. This is handled by the stylesheet in the form of additional CSS classes. The default font size of the browsers nowadays is `16px`. If you need to decrease the font size a litle, all you have to do is to add the class `font-size-15-px` to the `song` `<div>` element. The margins between verses and lines will be adjusted accordingly. There are further classes you can use:
 - `font-size-15-px`
 - `font-size-14-px`
-`font-size-15-px`
-`font-size-15-px`
-`font-size-15-px`
-`font-size-15-px`
-`font-size-15-px`
+- `font-size-13-px`
+- `font-size-12-px`
+- `font-size-11-px`
+- `font-size-10-px`
+- `font-size-9-px`
+
+If you need to scale down the song eve further, you are free to add smaller font sizes, but you should keep in mind that smaller font is harder to read. In most cases, you should not need to go lower than `12px`. Also, using two columns of the text should be regarded as a nuclear option to be used only when there is no other way.
+
+The font size classes should not be used like this
+```html
+<div class="song font-size-15-px font-size-14-px">
+```
+Only a single (or no) font class should be applied on a song at once, like this
+```html
+<div class="song font-size-12-px">
+```
+## First verse too close to the title
+The margins between the verses should be fine as they are managed by the stylesheet. The first verse may however need special care. The default setting should be this 
+```html
+<div class="song-text-column">
+<pre class="song-text-formatting">
+    
+<span class="verse" style="margin-top: 0px">
+```
+where the top margin is manually set to zero. By default, the `verse` top margin is negative, so setting it to zero moves it down. The empty line is also important. If your song does not have an author, it may look weird and you may want adjust the top margin.
+
+Note that the `style="margin-top: 0px"` can be added to any element in the HTML document (and used to change different properties than just the top margin) so that you actually have complete control over the way the song will look. But since that is not always necessary and writing a special markup for every song would take too much time, there is the template with the predefined stylesheet to give you a solid toolbox.
+
+To see minor changes like chord alingment or the margin between two verses, you usually don't need to look at the preview PDF (which takes some time to process). The application will show you the changes you made to the song as soon as you save them (`Ctrl + S` in the Code Editor). Be sure to check the PDF in the end to make sure the song looks as you want it too though.
+
+*NOTE: This information applies only as long as you are using the default templates and stylesheets. Should you modify them, it is possible the behavior will be different. You can always download the default templates from github; the application will also download them if it does not found any templates on the startup.*
