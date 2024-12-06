@@ -19,10 +19,13 @@
 - remove the unnecessary files from the repository
 - token vault should use a random IV and save it alongside the token cipher text, this way one can achive actual security if he uses a custom ecnryption password
 - recovery shell
+- CollectionEditor's list view could open a ("Delete", "Open link") pop-up menu on right click
 
 ## Ideas
 - Scripts are marked for removal as the Export will be done in Java once again, but maybe we could save the infrastructure, improve it and in the future for example have a simple script manager that will manage some handy Python scripts or idk
 - Markdown and Tex support alongside HTML?
+- Make SettingsManager thread-safe
+- Make CollectionManagers thread-safe
 
 # TODO (Server)
 - eventually implement token hashing so we enhance the security a little
