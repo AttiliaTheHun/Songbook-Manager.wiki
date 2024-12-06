@@ -117,7 +117,7 @@ An example of a line with both chords and lyrics may look like this:
 ```
 A thing to keep in mind is that `<pre>` tag displays its content as it is. It means that you have to manually keep the chords in sync with the lyrics by spacing them properly. That should not be that hard when you have them one over the other.
 ### Verses
-Most songs are divide into verses and these verses are visually separated. Use a `<span>` element with the class `verse` to create a verse and put all the `line` elements into this `<span>`. Create a new `<span>` element for each verse. You may want to keep an empty line between each two `verse` elements.
+Most songs are divided into verses and these verses are visually separated. Use a `<span>` element with the class `verse` to create a verse and put all the `line` elements into this `<span>`. Create a new `<span>` element for each verse. You may want to keep an empty line between each two `verse` elements.
 
 This snippet shows how to create two verses, each having a line of chords and lyrics.
 Such a transition between verse may look like this:
@@ -130,7 +130,7 @@ Such a transition between verse may look like this:
 </span>
 
 <span class="verse">
-<span class="line>
+<span class="line">
 <span class="chords">                         C            G</span>
 <span class="lyrics">R: Hej hou, hej hou, nač chodit do války,</span>
 </span>
@@ -213,11 +213,11 @@ where the top margin is manually set to zero. By default, the `verse` top margin
 
 Note that the `style="margin-top: 0px"` can be added to any element in the HTML document (and used to change different properties than just the top margin) so that you actually have complete control over the way the song will look. But since that is not always necessary and writing a special markup for every song would take too much time, there is the template with the predefined stylesheet to give you a solid toolbox.
 
-To see minor changes like chord alingment or the margin between two verses, you usually don't need to look at the preview PDF (which takes some time to process). The application will show you the changes you made to the song as soon as you save them (`Ctrl + S` in the Code Editor). Be sure to check the PDF in the end to make sure the song looks as you want it too though.
+To see minor changes like chord alingment or the margin between two verses, you usually don't need to look at the preview PDF (which takes some time to process). The application will show you the changes you made to the song as soon as you save them (`Ctrl + S` in the Code Editor). Be sure to check the PDF in the end to make sure the song looks as you want it to though.
 
 ## Tips and tricks
 ### Dual chords
-Soetimes you may want to have two sets of chords in the same song, one transposed for example. This can be done by adding new chords into each of the `line` elements where you want the chords to be. However the second set of chords should have the class `chords2` instead of `chords`. The `chords2` class does not really exist and the seconds set of chords will look exactly the same as the lyrics, but see for yourself if that is a problem:
+Sometimes you may want to have two sets of chords in the same song, one transposed for example. This can be done by adding new chords into each of the `line` elements where you want the chords to be. However the second set of chords should have the class `chords2` instead of `chords` to make it visually different. The `chords2` class does not really exist and the second set of chords will look exactly the same as the lyrics, but see for yourself if that is a problem:
 ![image](https://github.com/user-attachments/assets/9a425402-bde4-44d1-9af2-aae3bbfacc5e)
 ```html
 <span class="line">
@@ -241,9 +241,9 @@ You can add this code to any of the two songs to show you the borders:
 
 result
 ![image](https://github.com/user-attachments/assets/115e7d6e-a276-4b9b-b274-c59c43699f8f)
-You can use this trick on any other class like `line`, `song-text-column`, `song_author` and so on to see different borders, but be sure to chagne the color to differentiate one border from another.
+You can use this trick on any other class like `line`, `song-text-column`, `song_author` and so on to see different borders, but be sure to change the color to differentiate one border from another.
 
 ### Emphasize a song in the songlist
-In the previous exmample, you may have noticed that one song in the songlist (Seznam písní) is rendered in thick font as if it was more important. While it is not officially a feature, you may use this dirty trick to do the same. Putting text in `<b>` and `</b>` in HTML makes it to render as bold. If you name the song with these tags around the name, the webview will then parse these tags as actual HTML and display it bold. You will want to disable title binding in the [settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Client-Settings). The caveat is that these tags are now a name of the song in the database, so the song will be on the beginning of the list even if the content you see in the HTML should be somewhere else. In other words, it will break the alphabetical ordering for this song.
+In the previous exmample, you may have noticed that one song in the songlist (Seznam písní) is rendered in thick font as if it was more important. While it is not officially a feature, you may use this dirty trick to do the same. Putting text in `<b>` and `</b>` in HTML makes it to render as bold. If you name the song with these tags around the name, the webview will then parse these tags as actual HTML and display it as bold text. You will want to disable title binding in the [settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Client-Settings). The caveat is that these tags are now a part of the name of the song in the database, so the song will be on the beginning of the list even if the content you see in the HTML should be somewhere else. In other words, it will break the alphabetical ordering for this song.
 
-*NOTE: This information applies only as long as you are using the default templates and stylesheets. Should you modify them, it is possible the behavior will be different. You can always download the default templates from github; the application will also download them if it does not found any templates on the startup.*
+*NOTE: This information applies only as long as you are using the default templates and stylesheets. Should you modify them, it is possible the behavior will be different. You can always download the default templates from github; the application will also download them if it does not find any templates on the startup.*
