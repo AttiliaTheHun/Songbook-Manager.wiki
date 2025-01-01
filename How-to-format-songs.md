@@ -228,7 +228,7 @@ Sometimes you may want to have two sets of chords in the same song, one transpos
 ```
 Notice how the second chords are shifted one character to the right. That is because the class name is longer, but there has to be the same number of spaces  to make sure the chords display at the same places.
 ### Seeing the borders
-When the application displays the songs next to each other, you may sometimes want to know how much space is there in the midddle between the songs, to see if there is enough spaces between the end of the text and the start of the new song.
+When the application displays the songs next to each other, you may sometimes want to know how much space is there in the midddle between the songs, to see if there is enough space between the end of the text and the start of the new song.
 
 You can add this code to any of the two songs to show you the borders:
 ```html
@@ -241,9 +241,33 @@ You can add this code to any of the two songs to show you the borders:
 
 result
 ![image](https://github.com/user-attachments/assets/115e7d6e-a276-4b9b-b274-c59c43699f8f)
-You can use this trick on any other class like `line`, `song-text-column`, `song_author` and so on to see different borders, but be sure to change the color to differentiate one border from another.
+You can use this trick on any other class like `line`, `song-text-column`, `song-author` and so on to see different borders, but be sure to change the color to differentiate one border from another.
 
 ### Emphasize a song in the songlist
 In the previous exmample, you may have noticed that one song in the songlist (Seznam písní) is rendered in thick font as if it was more important. While it is not officially a feature, you may use this dirty trick to do the same. Putting text in `<b>` and `</b>` in HTML makes it to render as bold. If you name the song with these tags around the name, the webview will then parse these tags as actual HTML and display it as bold text. You will want to disable title binding in the [settings](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Client-Settings). The caveat is that these tags are now a part of the name of the song in the database, so the song will be on the beginning of the list even if the content you see in the HTML should be somewhere else. In other words, it will break the alphabetical ordering for this song.
 
-*NOTE: This information applies only as long as you are using the default templates and stylesheets. Should you modify them, it is possible the behavior will be different. You can always download the default templates from github; the application will also download them if it does not find any templates on the startup.*
+### Note alongside chords
+If you want to add a note on the same row as are the chords but you do not want the note to look like the chords do, you can use this. In the following example, I want to add the note that there is a riff being played over that chord, but I do not want the note to be bold like the chords are. The solution is to wrap the note in another `<span>` element and style this element to my needs. Adding the note outside of the `chords` `<span>` element would break the markup.
+
+```html
+<span class="line">
+<span class="chords">   E         F#m  <span> ---(RIFF)</span></span>
+<span class="lyrics">   A solitary man</span>
+</span>
+```
+
+somewhere in the song, I add this code
+```html
+<style>
+.chords > span {
+    font-weight: normal;
+}
+</style>
+```
+This code says that the content of every `<span>` element whose parent element has the class `chords` should have normal thickness of text. The end result can then look like this with the note visually not interfering with the chords.
+
+
+![image](https://github.com/user-attachments/assets/1f33ff77-33d9-4220-9515-cc306130dc73)
+
+
+*NOTE: The information on this page applies only as long as you are using the default templates and stylesheets. Should you modify them, it is possible the behavior will be different. You can always download the default templates from github; the application will also download them if it does not find any templates on the startup.*
