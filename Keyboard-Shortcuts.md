@@ -10,19 +10,19 @@ Main window is the window where you see a page of the actual songbook along with
 - **Ctrl + R** - refresh
 - **Ctrl + H** - open GitHub wiki (help)
 - **Ctrl + O** - open associated links
-- **Ctrl + N** - adds a new song
-- **Ctrl + Alt + A** - Opens the remote [server admin panel](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts/)
-- **Ctrl + Alt + L** - Opens the log file
-- **Ctrl + Alt + S** - Opens the settings.
-- **Ctrl + Alt + Shift + S** - Opens recovery shell
+- **Ctrl + N** - add new song
+- **Ctrl + Alt + A** - Open the remote [server admin panel](https://github.com/AttiliaTheHun/Songbook-Manager/wiki/Keyboard-Shortcuts/)
+- **Ctrl + Alt + L** - Open the log file
+- **Ctrl + Alt + S** - Open the settings.
+- **Ctrl + Alt + Shift + S** - Open recovery shell
 ## Collection Editor
 Collection Editor is the window which pops up when you click the 'Edit' button in the Main Window. It contains a listview and a toolbar of buttons in the bottom.
 ### Available shortcuts:
 - **Delete** - delete selected item 
 - **Ctrl + R** - refresh list
-- **Shift + Delete** - deletes currently selected song without confirmation dialog
-- **Ctrl + N** - adds a new song
-- **Ctrl + Shift + N** - adds an easter version of the currently selected song
+- **Shift + Delete** - delete currently selected song without confirmation dialog
+- **Ctrl + N** - add new song
+- **Ctrl + Shift + N** - add an easter version of the currently selected song
 ## HTML Editor
 HTML Editor is the window you can edit your songs in. It opens upon clicking 'Edit HTML' button.
 ### Available shortcuts:
