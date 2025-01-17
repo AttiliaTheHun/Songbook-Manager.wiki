@@ -8,7 +8,9 @@ To build the project, you need to be able to work with the following tools:
 Now you can download the source code as a `.zip` to avoid using Git and you can use any other IDE to avoid using IntelliJ. I do not see an easy way to get around without Maven though.
 
 If you decide to use git, the following command will download the source code for you:
-`git clone https://github.com/AttiliaTheHun/Songbook-Manager.git`
+```bash
+git clone https://github.com/AttiliaTheHun/Songbook-Manager.git
+```
 
 You should then be able to open this folder as a project in IntelliJ IDEA.
 
@@ -20,7 +22,7 @@ You need to persuade Maven to do the following for you:
 - Build `jar` with dependecies that contains the compiled code along with resources and manifest
 - Run Launch4J to wrap this `jar` into an `exe`
 
-On the right you can open a Maven option menu. You want to chose either `Lifecycle > package` (better) or `Plugins > assembly` and then `Plugin > launch4j`.
+On the right in the IDE you can open a Maven option menu. You want to chose either `Lifecycle > package` (better) or `Plugins > assembly`, and then `Plugin > launch4j`.
 
 It may not work at first and you may need to do some debugging or try multiple times. Make sure the plugin you are running is enabled. In the `pom.xml` file, a plugin can be disabled by the following line
 ```xml
