@@ -26,14 +26,14 @@ Here you can manage the collection using the toolbar on the bottom. In the listv
 
 The `n` is simply the index in the collection when sorted alphabetically. The `name` is the name in the song database, it may differ from the title of the song HTML file. The `id` is the songs's unique identifier in the collection. It corresponds to the filename of the song. The `url` holds the associated link. The `active` checkbox shows whether the song is currently being displayed in the collection or it has been deactivated.
 
-The 'Edit Song Record' button lets you change the information about the song that is in the song database.
+The `Edit Song Record` button lets you change the information about the song that is in the song database.
 
-The 'Edit Song HTML' button will open a code editor window for you where you can format the song.
+The `Edit Song HTML` button will open a code editor window for you where you can format the song.
 
-The 'Navigate to Song' button will show you the page with the song in the main window. It works only if the song collection is the same as the active collection.
+The `Navigate to Song` button will show you the page with the song in the main window. It works only if the song collection is the same as the active collection.
 
-The 'Preview PDF' button will create and open a PDF file of the song. It will be oriented as portrait A4 page.
+The `Preview PDF` button will create and open a PDF file of the song. It will be oriented as portrait A4 page.
 
-The 'Delete Song' button deletes the song from the collection and also deletes the song's source file. Use `Shift + Delete` to skip the confirmation dialog.
+The `Delete Song` button deletes the song from the collection and also deletes the song's source file. Use `Shift + Delete` to skip the confirmation dialog.
 
-The 'Add New Song' button will add a new song to the collection.
+The `Add New Song` button will add a new song to the collection.
