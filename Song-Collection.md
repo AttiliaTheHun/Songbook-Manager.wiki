@@ -12,6 +12,10 @@ A song record consists of the following fields:
 `active` is a boolean (`true`/`false`). When a song is marked as not active (`active` is on `false`), it will not be displayed in the WebView or included into the export file. It is a required property which defaults to `true`;
 
 It is recommended to *deactivate* songs instead of deleting them, because you may later *reactivate* them by clicking a single button, compared to the effort of creating the song all over again.
+
+#### System songs
+There are some special songs that are not actually part of the songbook. They do not have conventional ids, but they can still be navigated to. For the Frontpage song (it is regarded as a song by the program) the id is `frontpage`. For a page of the songlist the id is `songlist` followed by its number, for example `songlist0` is the id of the first songlist part.
+
 ## Collection Editor
 Collection Editor is a window you can open through the `Edit` button in the menu of the Main Window. It is located under the label *Collection*.
 
