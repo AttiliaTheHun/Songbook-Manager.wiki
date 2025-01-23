@@ -8,6 +8,7 @@ Main window is the window where you see a page of the actual songbook along with
 - **Ctrl + S** - save data
 - **Ctrl + L** - load data
 - **Ctrl + R** - refresh
+- **Ctrl + Shift + R** - hardcore refresh
 - **Ctrl + H** - open GitHub wiki (help)
 - **Ctrl + O** - open associated links
 - **Ctrl + N** - add new song
